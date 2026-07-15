@@ -1,0 +1,24 @@
+# Build folders
+Debug/
+Release/
+
+# STM32CubeIDE
+.settings/
+.metadata/
+
+# Eclipse
+*.launch
+
+# Object files
+*.o
+*.d
+
+# Temporary files
+*.log
+*.tmp
+
+# macOS
+.DS_Store
+
+# VS Code
+.vscode/

@@ -1,0 +1,2 @@
+../Core/Src/bh1750.c:7:19:BH1750_Init	24	static
+../Core/Src/bh1750.c:28:19:BH1750_ReadLux	32	static

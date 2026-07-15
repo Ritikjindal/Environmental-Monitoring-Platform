@@ -1,0 +1,2 @@
+../Core/Src/sensor_manager.c:7:19:SensorManager_Init	16	static
+../Core/Src/sensor_manager.c:26:19:SensorManager_Update	40	static

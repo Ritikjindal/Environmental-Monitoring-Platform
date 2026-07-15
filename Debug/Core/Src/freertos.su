@@ -1,0 +1,2 @@
+../Core/Src/freertos.c:66:13:LowPower_PeripheralsBusy	4	static
+../Core/Src/freertos.c:88:6:vPortSuppressTicksAndSleep	64	static,ignoring_inline_asm

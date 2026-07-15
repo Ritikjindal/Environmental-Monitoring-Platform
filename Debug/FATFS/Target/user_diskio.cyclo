@@ -1,0 +1,5 @@
+../FATFS/Target/user_diskio.c:59:9:USER_initialize	3
+../FATFS/Target/user_diskio.c:76:9:USER_status	3
+../FATFS/Target/user_diskio.c:89:9:USER_read	5
+../FATFS/Target/user_diskio.c:110:9:USER_write	5
+../FATFS/Target/user_diskio.c:133:9:USER_ioctl	6

@@ -1,0 +1,10 @@
+../Core/Src/sd_spi.c:16:13:SD_CS_Low	1
+../Core/Src/sd_spi.c:19:13:SD_CS_High	1
+../Core/Src/sd_spi.c:24:16:SD_SPI_TxRx	1
+../Core/Src/sd_spi.c:33:13:SD_SPI_Idle8Clocks	1
+../Core/Src/sd_spi.c:42:13:SD_WaitReady	3
+../Core/Src/sd_spi.c:58:16:SD_SendCommand	4
+../Core/Src/sd_spi.c:88:19:SD_SPI_Init	20
+../Core/Src/sd_spi.c:208:6:SD_SPI_IsInitialized	1
+../Core/Src/sd_spi.c:212:19:SD_SPI_ReadBlock	7
+../Core/Src/sd_spi.c:254:19:SD_SPI_WriteBlock	6
